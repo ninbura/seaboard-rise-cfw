@@ -1,0 +1,10 @@
+[package]
+name = "rise2-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4.5", features = ["derive"] }
+rise2-core = { path = "../rise2-core" }

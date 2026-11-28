@@ -1,0 +1,10 @@
+/target/
+*.syx
+*.bin
+*.elf
+*.asm
+/out/
+/captures/
+/work/
+__pycache__/
+*.pyc
